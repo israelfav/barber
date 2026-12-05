@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RazorCut - Barber Shop HTML Template</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Animate On Scroll (AOS) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+        <h1>Premium Haircuts, <span>Sharp Styles</span></h1>
+        <p>Book your appointment today and get a fresh look!</p>
+        <a href="#booking" class="btn pulse">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services Section ===== -->
+  <section class="services">
+    <div class="container">
+      <h2 data-aos="fade-up">Our Services</h2>
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-cut"></i>
+          <h3>Haircut</h3>
+          <p>Professional styling for all hair types.</p>
+          <span class="price">$30</span>
+        </div>
+        <!-- Service 2 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-user-tie"></i>
+          <h3>Beard Trim</h3>
+          <p>Sharp lines and smooth finishes.</p>
+          <span class="price">$20</span>
+        </div>
+        <!-- Service 3 -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-spa"></i>
+          <h3>Styling</h3>
+          <p>Perfect look for any occasion.</p>
+          <span class="price">$15</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery Section ===== -->
+  <section class="gallery">
+    <div class="container">
+      <h2 data-aos="fade-up">Our Work</h2>
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+          <img src="images/gallery1.jpg" alt="Barber Work">
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+          <img src="images/gallery2.jpg" alt="Barber Work">
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+          <img src="images/gallery3.jpg" alt="Barber Work">
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+          <img src="images/gallery4.jpg" alt="Barber Work">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials Section ===== -->
+  <section class="testimonials">
+    <div class="container">
+      <h2 data-aos="fade-up">What Clients Say</h2>
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Best haircut I've ever had! The barber paid attention to every detail."</p>
+          <div class="client">
+            <img src="images/client1.jpg" alt="Client">
+            <h4>John D.</h4>
+          </div>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Always a great experience. Highly recommend!"</p>
+          <div class="client">
+            <img src="images/client2.jpg" alt="Client">
+            <h4>Mike T.</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Booking Section ===== -->
+  <section id="booking" class="booking">
+    <div class="container">
+      <h2 data-aos="fade-up">Book an Appointment</h2>
+      <form class="booking-form" data-aos="fade-up" data-aos-delay="100">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="date" required>
+        <button type="submit" class="btn">Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer Section ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>RazorCut</h3>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Barber St, City</p>
+          <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2023 RazorCut. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <!-- AOS (Animate On Scroll) -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Main JS -->
+  <script src="js/script.js"></script>
+</body>
+    </html>
